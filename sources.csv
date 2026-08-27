@@ -1,0 +1,23 @@
+url,source_type,school_name,department,browser,optional,notes
+https://sc.edu/study/colleges_schools/moore/study/international_business/degree_programs/master_of_international_business/mib_faculty.php,faculty_directory,University of South Carolina,International Business,yes,no,IB faculty list; listing-only
+https://www.stern.nyu.edu/faculty,faculty_directory,New York University,,yes,no,Paginated faculty directory; hybrid for research interests
+https://msb.georgetown.edu/faculty-research/,faculty_directory,Georgetown University,,yes,no,Faculty research hub with /profiles/ links
+https://www.herbert.miami.edu/faculty-research/directory/index.html,faculty_directory,University of Miami,,yes,no,Names/titles on directory; emails usually not public
+https://kelley.iu.edu/faculty-research/faculty-directory/,faculty_directory,Indiana University,,yes,no,Directory lists names titles emails and interests
+https://broad.msu.edu/directory/,faculty_directory,Michigan State University,,yes,yes,JS directory often bot-blocked; optional so other schools can complete
+https://mgmt.wharton.upenn.edu/faculty-list/,faculty_directory,University of Pennsylvania,Management,yes,no,Wharton Management faculty with emails on page
+https://www.mccombs.utexas.edu/faculty-and-research/faculty-directory/,faculty_directory,University of Texas at Austin,,yes,no,McCombs faculty profiles (hybrid: directory names + profile emails)
+https://carlsonschool.umn.edu/faculty-research/directory-tenured-tenure-track,faculty_directory,University of Minnesota,,yes,no,Carlson tenured/tenure-track directory
+https://www.hbs.edu/faculty/Pages/browse.aspx?faculty=Current,faculty_directory,Harvard University,,yes,yes,HBS faculty browse; often JS/bot-blocked in headless — optional
+https://www.darden.virginia.edu/faculty-research/directory,faculty_directory,University of Virginia,,yes,no,UVA Darden faculty directory with emails
+https://business.rice.edu/faculty,faculty_directory,Rice University,,yes,no,Rice Business faculty directory with /person/ profiles
+https://mitsloan.mit.edu/faculty/faculty-directory,faculty_directory,Massachusetts Institute of Technology,,yes,no,MIT Sloan faculty directory
+https://www.fuqua.duke.edu/faculty-research/directory/all,faculty_directory,Duke University,,yes,no,Fuqua all-faculty directory
+https://www.kellogg.northwestern.edu/academics-research/faculty-directory/,faculty_directory,Northwestern University,,yes,no,Kellogg faculty directory
+https://haas.berkeley.edu/faculty/,faculty_directory,University of California Berkeley,,yes,no,Berkeley Haas faculty directory
+https://www.anderson.ucla.edu/faculty-and-research/faculty-directory,faculty_directory,University of California Los Angeles,,yes,no,UCLA Anderson faculty directory
+https://www.kenan-flagler.unc.edu/faculty/,faculty_directory,University of North Carolina,,yes,no,Kenan-Flagler faculty directory
+https://michiganross.umich.edu/faculty-research/directory,faculty_directory,University of Michigan,,yes,no,Michigan Ross faculty directory
+https://som.yale.edu/faculty-research/faculty-directory,faculty_directory,Yale University,,yes,yes,Yale SOM directory is JS-heavy; optional until selectors prove out
+https://business.columbia.edu/directory/faculty,faculty_directory,Columbia University,,yes,yes,Columbia CBS faculty search is JS-heavy; optional
+manual_entries.csv,manual,,,,no,Paste AIB member exports here

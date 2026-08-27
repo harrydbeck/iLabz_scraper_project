@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+# Scraped output contains real professor names/emails (PII) plus run logs —
+# keep this local/shared via Drive, not in git history. See README.
+output/
+.DS_Store
+.claude/settings.local.json

@@ -1,0 +1,11 @@
+url,source_type,school_name,department,browser,optional,notes
+https://www.hbs.edu/faculty/Pages/browse.aspx?faculty=Current,faculty_directory,Harvard University,,yes,yes,HBS faculty browse; often JS/bot-blocked in headless — optional
+https://www.darden.virginia.edu/faculty-research/directory,faculty_directory,University of Virginia,,yes,no,UVA Darden faculty directory with emails
+https://business.rice.edu/faculty,faculty_directory,Rice University,,yes,no,Rice Business faculty directory with /person/ profiles
+https://mitsloan.mit.edu/faculty/faculty-directory,faculty_directory,Massachusetts Institute of Technology,,yes,no,MIT Sloan faculty directory
+https://www.fuqua.duke.edu/faculty-research/directory/all,faculty_directory,Duke University,,yes,no,Fuqua all-faculty directory
+https://www.kellogg.northwestern.edu/academics-research/faculty-directory/,faculty_directory,Northwestern University,,yes,no,Kellogg faculty directory
+https://haas.berkeley.edu/faculty/,faculty_directory,University of California Berkeley,,yes,no,Berkeley Haas faculty directory
+https://www.anderson.ucla.edu/faculty-and-research/faculty-directory,faculty_directory,University of California Los Angeles,,yes,no,UCLA Anderson faculty directory
+https://www.kenan-flagler.unc.edu/faculty/,faculty_directory,University of North Carolina,,yes,no,Kenan-Flagler faculty directory
+https://michiganross.umich.edu/faculty-research/directory,faculty_directory,University of Michigan,,yes,no,Michigan Ross faculty directory
